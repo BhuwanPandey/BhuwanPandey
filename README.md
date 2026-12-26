@@ -9,7 +9,7 @@ Hi, I'm Bhuwan Pandey, a passionate self-taught Frontend web developer as well a
 
 - 🌱 I’m currently focusing on cool and realworld project.
 - 👯 I’m looking to collaborate with talented creator.
-- 🥅 2025 Goals: Contribute more to Open Source projects.
+- 🥅 2027 Goals: Contribute more to Open Source projects.
 - ⚡ Good fact: Always interested to learn new technology.
 
 ### Connect with me:
